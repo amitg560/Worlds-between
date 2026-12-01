@@ -60,4 +60,4 @@ Feedback and discussion are welcome, especially about:
 - How caring for worlds can benefit players
 - Ideas for a small first prototype
 
-Open an issue to share an idea, introduce yourself or ask a question.
+Open an a discussion to share an idea, introduce yourself or ask a question.
